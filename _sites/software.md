@@ -41,6 +41,13 @@ description: A collection of links to all important MQTT brokers/servers, MQTT c
       </div>
    <!-- Entry -->
       <div class="panel-item">
+         <img src="{{ 'assets/img/mqtt-logo.svg' | relative_url }}" class="software-logo mqtt-logo" alt="MQTT Logo">
+         <div class="panel-item-description"><a href="https://approok.com/docs/0.1.0/how-to/publish-a-sensor-reading-through-the-embedded-mqtt-broker/"><h3>AppRook MQTT Broker</h3></a>
+            AppRook MQTT Broker is an open-source MQTT 3.1.1 broker that runs inside a Java application. It supports QoS 0 and QoS 1. An optional SQLite journal lets the broker resume pending QoS 1 deliveries after a restart.
+         </div>
+      </div>
+   <!-- Entry -->
+      <div class="panel-item">
          <img src="{{ 'assets/img/software/async-mqtt.png' | relative_url }}" class="software-logo" alt="async_mqtt Logo">
          <div class="panel-item-description"><a href="https://github.com/redboltz/async_mqtt"><h3>async_mqtt</h3></a>
             An open-source MQTT broker using C++17 that supports MQTT v3.1.1 and v5.0. It also supports TLS, WebSocket, and multi-core scale-out. Licensed under the Boost Software License - Version 1.0.
