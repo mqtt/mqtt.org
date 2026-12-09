@@ -184,6 +184,18 @@ description: A collection of links to all important MQTT brokers/servers, MQTT c
       </div>
    <!-- Entry -->
       <div class="panel-item">
+         <img src="{{ 'assets/img/mqtt-logo.svg' | relative_url }}" class="software-logo mqtt-logo" alt="MQTT Logo">
+         <div class="panel-item-description">
+         <a href="https://github.com/Ksiw/LocalBro"><h3>LocalBro</h3></a>
+         LocalBro is a lightweight, high-performance open-source MQTT broker written in Rust.
+         Supports MQTT 3.1.1 and 5.0, TLS, WebSocket, ACLs, MQTT bridging, interactive TUI and CLI.
+         Achieves over 4 million QoS 0, 1 million QoS 1 and 585,000 QoS 2 deliveries per second in reproducible benchmarks.
+         Available for Linux (x86_64 and ARM64) and Windows.
+         <a href="https://github.com/Ksiw/mqtt-bench-rs">Benchmark tool</a>.
+         </div>
+      </div>
+   <!-- Entry -->
+      <div class="panel-item">
          <img src="{{ 'assets/img/mqtt-logo.svg' | relative_url }}" class="software-logo mqtt-logo" alt="Moquette Logo">
          <div class="panel-item-description"><a href="https://github.com/andsel/moquette"><h3>Moquette</h3></a>
          Moquette is a Java MQTT broker based on an eventing model with Netty.
@@ -673,6 +685,7 @@ description: A collection of links to all important MQTT brokers/servers, MQTT c
                <li><a href="https://everything.curl.dev/usingcurl/mqtt">curl</a> - Basic support for publish and subscribe.</li>
                <li><a href="https://nanomq.io">NanoMQ pub/sub</a> - A high performance command-line toolkit for MQTT debugging and benchmarking, provided with nanomq package, backed by EMQ.</li>
                <li><a href="https://github.com/volkanalkilic/ThingsOn.MQTT.Bench">ThingsOn MQTT Bench</a> - ThingsOn MQTT Bench is a simple Cross-platform .NET Core benchmark tool for MQTT brokers. It measures the maximum number of messages that can be sent to the broker in a specified amount of time.</li>
+               <li><a href="https://github.com/Ksiw/mqtt-bench-rs">mqtt-bench-rs</a> - An open-source, high-performance MQTT benchmarking and load testing tool written in Rust. Supports MQTT 3.1.1 and 5.0, all three QoS levels, throughput and latency measurements, and reproducible broker performance comparisons.</li>
             </ul>
          <div class="subhead">Commercial Applications</div>
          <ul>
