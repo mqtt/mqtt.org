@@ -723,6 +723,7 @@ description: A collection of links to all important MQTT brokers/servers, MQTT c
             <li><a href="https://code.google.com/p/moquette-mqtt/">moquette-mqtt</a> – an MQTT plugin for Apache Mina, written in Java</li>
             <li><a href="https://plugins.octoprint.org/plugins/mqtt/">MQTT</a> - An <a href="https://octoprint.org">OctoPrint</a> plugin to add support for subscribing and publishing to MQTT topics.</li>
             <li><a href="https://github.com/dmiller44/mule-module-mqtt">mule-module-mqtt</a> – a Mule ESB Connector</li>
+            <li><a href="https://github.com/nodecode-ai/cells/tree/main/tools/nodecode-mqtt">nodecode-mqtt</a> - An open-source pure Common Lisp MQTT 3.1.1 plugin (cell) for <a href="https://nodecode.ai/docs/cells">Nodecode</a> supporting allowlist-gated publish (QoS 1) and topic reads over TCP/TLS.</li>
             <li><a href="https://plugins.octoprint.org/plugins/mqttpublish/">OctoPrint-MQTTPublish</a> - An <a href="https://octoprint.org">OctoPrint</a> plugin to add buttons to the navbar to publish messages to an MQTT server.</li>
             <li><a href="https://plugins.octoprint.org/plugins/tasmota_mqtt/">OctoPrint-TasmotaMQTT</a> - An <a href="https://octoprint.org">OctoPrint</a> plugin to control Tasmota devices via the MQTT protocol.</li>
             <li><a href="http://blog.stephen-swann.co.uk/2012/06/tdi-and-mqtt-to-rsmb.html">TDI MQTT</a> – a Tivoli Directory Integrator plugin based on (the deprecated) IA92 SupportPac client</li>
