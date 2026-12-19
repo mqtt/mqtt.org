@@ -325,10 +325,17 @@ description: A collection of links to all important MQTT brokers/servers, MQTT c
          </div>
       </div>
     <!-- Entry -->
-      <div class="panel-item last">
+      <div class="panel-item">
          <img src="{{ 'assets/img/software/tbmq.svg' | relative_url }}" class="software-logo mqtt-logo" alt="TBMQ Logo">
          <div class="panel-item-description"><a href="https://thingsboard.io/products/mqtt-broker"><h3>TBMQ</h3></a>
             <a href="https://github.com/thingsboard/tbmq">TBMQ</a> is an open-source, highly scalable, and durable MQTT message broker developed by <a href="https://thingsboard.io">ThingsBoard</a> for real-time data processing across IoT ecosystems of any scale. It efficiently handles millions of concurrent client connections and processes millions of messages per second while maintaining low latency and reliable delivery. Designed for horizontal scalability, TBMQ seamlessly expands across cluster nodes to support massive deployments with millions of connected devices.
+         </div>
+      </div>
+   <!-- Entry -->
+      <div class="panel-item last">
+         <img src="{{ 'assets/img/mqtt-logo.svg' | relative_url }}" class="software-logo mqtt-logo" alt="GMQ Logo">
+         <div class="panel-item-description"><a href="https://greatmqtt.com"><h3>GMQ</h3></a>
+            GMQ is a multi-tenant MQTT 5 broker written from scratch in C and offered as a hosted service in the EU. Every device authenticates with its own client certificate over mutual TLS, and each account gets its own certificate authority, an isolated namespace for client IDs and topics, and its own rate limits. It supports QoS 0, 1 and 2, persistent sessions, retained messages and shared subscriptions, and its <a href="https://greatmqtt.com/performance.html">load tests and comparison with other brokers</a> are published. A free plan is available.
          </div>
       </div>
    <!-- closing div -->
