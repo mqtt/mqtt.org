@@ -140,6 +140,13 @@ description: A collection of links to all important MQTT brokers/servers, MQTT c
          HiveMQ is a MQTT broker which was built from the ground up with maximum scalability and enterprise-ready security in mind. It comes with native web socket support and an open source plugin SDK to extend its functionality or integrate it with other components. A <a href="https://www.hivemq.com/public-mqtt-broker/">public test server</a> is also available.
          </div>
       </div>
+    <!-- Entry -->
+      <div class="panel-item">
+         <img src="{{ 'assets/img/mqtt-logo.svg' | relative_url }}" class="software-logo mqtt-logo" alt="MQTT Logo">
+         <div class="panel-item-description"><a href="https://kovaiedge.io/indiMQ/"><h3>IndiMQ</h3></a>
+            IndiMQ is an open source MQTT 3.1.1 and 5.0 broker written in Rust. A single binary includes clustering, persistence, a SQL rule engine, Sparkplug B, an MQTT-SN gateway, MQTT over QUIC and a web dashboard.
+         </div>
+      </div>
    <!-- Entry -->
       <div class="panel-item">
          <img src="{{ 'assets/img/software/jmqtt.png' | relative_url }}" class="software-logo" alt="Jmqtt Logo">
